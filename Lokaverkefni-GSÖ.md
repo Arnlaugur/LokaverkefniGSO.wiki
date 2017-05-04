@@ -7,3 +7,5 @@
 27.4.2017: Kennari veikur. 
 
 2.5.2017: Kennari veikur en unnum í verkefni.
+
+4.5.2017 Kláruðum Databasið og byrjuðum á select skipunum
